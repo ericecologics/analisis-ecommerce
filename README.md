@@ -1,4 +1,4 @@
-# Análisis de rentabilidad de un ecommerce
+# Análisis de rentabilidad de un ecommerce ModaYa
 
 Proyecto de práctica con **datos ficticios generados con IA**.
 
